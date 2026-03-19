@@ -10,7 +10,7 @@ This wiki serves to inform users about:
 
 ## Project Documents
 
-This wiki contains project documents for all things related to A+ management
+This wiki contains project documents for all things related to CuriosityHub
 
 ### List of project documents:
 - [[Requirements]]
